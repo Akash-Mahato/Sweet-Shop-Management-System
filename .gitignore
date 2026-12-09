@@ -1,0 +1,22 @@
+# dependencies & build output
+node_modules/
+dist/
+dist-ssr/
+
+# live shop data (created on first run) — never commit real orders / customer details
+backend/data.json
+backend/data.json.*
+
+# owner-uploaded photos stay local; only the bundled seed images are tracked
+backend/uploads/*
+!backend/uploads/gulab.jpg
+!backend/uploads/kaju.jpg
+!backend/uploads/mysore.jpg
+!backend/uploads/rasgulla.jpg
+
+# logs / editor files
+*.log
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
